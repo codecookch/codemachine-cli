@@ -5,3 +5,6 @@ package-lock.json
 .*
 !.github
 _*
+# source components live in folders named output/ (override global output/)
+!/src/**/output/
+!/src/**/output/**
